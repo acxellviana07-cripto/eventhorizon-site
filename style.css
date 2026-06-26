@@ -1,0 +1,370 @@
+/* =========================
+   EVENTHORIZON - STYLE.CSS
+   Desenvolvido por Acxell Viana © 2026
+   Tema: Dark Premium + Neon
+========================= */
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0b0b0f;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  width: 100%;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 20, 30, 0.7);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #00a8ff;
+}
+
+.logo i {
+  color: #00a8ff;
+}
+
+.pesquisa {
+  display: flex;
+  align-items: center;
+  background: #151520;
+  padding: 8px;
+  border-radius: 10px;
+  width: 40%;
+}
+
+.pesquisa input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.pesquisa button {
+  background: #00a8ff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #000;
+  transition: 0.3s;
+}
+
+.pesquisa button:hover {
+  transform: scale(1.05);
+}
+
+.acoes button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.acoes button:hover {
+  color: #00a8ff;
+}
+
+/* =========================
+   MENU LATERAL
+========================= */
+
+#menu {
+  position: fixed;
+  right: -300px;
+  top: 0;
+  width: 300px;
+  height: 100%;
+  background: #12121a;
+  padding: 20px;
+  transition: 0.4s;
+  z-index: 2000;
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#menu.ativo {
+  right: 0;
+}
+
+.menu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  color: #00a8ff;
+}
+
+#menu ul {
+  list-style: none;
+}
+
+#menu ul li {
+  padding: 15px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+#menu ul li:hover {
+  background: rgba(0, 168, 255, 0.1);
+  color: #00a8ff;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  height: 90vh;
+  background: url("assets/images/banner.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+  max-width: 700px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  color: #00a8ff;
+  margin: 10px 0;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #00a8ff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =========================
+   CATEGORIAS
+========================= */
+
+.categorias {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.categoria-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.categoria {
+  background: #151520;
+  padding: 20px;
+  border-radius: 15px;
+  width: 150px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.categoria:hover {
+  transform: translateY(-5px);
+  background: rgba(0, 168, 255, 0.1);
+}
+
+/* =========================
+   CATALOGO
+========================= */
+
+.catalogo {
+  padding: 60px 20px;
+}
+
+.catalogo h2 {
+  margin-bottom: 20px;
+  color: #00a8ff;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.cards::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cards::-webkit-scrollbar-thumb {
+  background: #00a8ff;
+  border-radius: 10px;
+}
+
+.card {
+  min-width: 220px;
+  background: #151520;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.card p {
+  padding: 0 10px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.card span {
+  display: block;
+  padding: 10px;
+  color: #00a8ff;
+  font-weight: bold;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #00a8ff;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #0086cc;
+}
+
+/* =========================
+   NEWSLETTER
+========================= */
+
+.newsletter {
+  padding: 60px 20px;
+  text-align: center;
+  background: #11111a;
+}
+
+.newsletter-box {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.newsletter-box input {
+  padding: 12px;
+  width: 250px;
+  border: none;
+  outline: none;
+}
+
+.newsletter-box button {
+  padding: 12px 20px;
+  background: #00a8ff;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  background: #0a0a0f;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  color: #aaa;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #00a8ff;
+}
+
+.creditos {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 768px) {
+  .pesquisa {
+    display: none;
+  }
+
+  .cards {
+    flex-direction: row;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+}
